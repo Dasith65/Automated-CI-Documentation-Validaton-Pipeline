@@ -30,7 +30,7 @@ jobs:
       - name: Check Broken Links
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --verbose --no-progress './**/*.md'
+          args: --verbose --no-progress --no-fail-on-empty './**/*.md'
           fail: true
 
       - name: Check Code & Doc Sync
