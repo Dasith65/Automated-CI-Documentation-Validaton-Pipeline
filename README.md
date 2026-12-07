@@ -1,6 +1,6 @@
 # Automated CI Documentation Validation Pipeline
 
-An automated Continuous Integration (CI) pipeline built with **GitHub Action** to enforce documentation quality, foematting standards, link validity, and code-to-documentation synchronization.
+An automated Continuous Integration (CI) pipeline built with **GitHub Action** to enforce documentation quality, formatting standards, link validity, and code-to-documentation synchronization.
 
 ## Features
 

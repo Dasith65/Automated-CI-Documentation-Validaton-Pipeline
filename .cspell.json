@@ -7,7 +7,7 @@
     "lychee",
     "cspell",
     "Endpoints"
-    "foematting"
+    "formatting"
  ],
  "ignorePaths": [
   "node_modules/**",
