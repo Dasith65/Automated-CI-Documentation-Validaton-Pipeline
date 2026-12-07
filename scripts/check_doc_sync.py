@@ -11,6 +11,8 @@ def get_changed_files():
 
 def master():
     changed_files = get_changed_files()
+    print("changed files:", changed_files)
+
     src_changed = any(f.startswith("src/") for f in changed_files)
     docs_changed = any(f.startswith("dosc/") for f in changed_files)
 
