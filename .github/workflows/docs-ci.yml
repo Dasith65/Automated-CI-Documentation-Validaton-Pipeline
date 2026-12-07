@@ -1,0 +1,44 @@
+name: Documentation Validation Pipeline
+
+on:
+  pull_request:
+    branches: [ master ]
+  push:
+    branches: [ master ]
+
+jobs:
+  validate-docs:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Respository
+        uses: action/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Markdown Lint
+        uses: DavidAnson/markdownlint-cli2-action@v16
+        with:
+          globs: '**/*.md'
+
+      - name: Spell Check with CSpell
+        uses: streetsidesoftware/cspell-action@v6
+        with:
+          files: '**/*.md'
+          config: '.cspell.json'
+
+      - name: Check Broken Links
+        uses: lycheeverse/lychee--action@v2
+        with:
+          args: --verbose --no-progress './**/*.md'
+          fail: true
+
+      - name: Check Code & Doc Sync
+        if: github.event_name == 'pull_request' && !contains(github.event.pull_request.title, '[skip-docs]')
+        run: python3 scripts/check_doc_sync.py 
+
+
+
+
+
+ 

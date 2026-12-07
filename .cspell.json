@@ -1,0 +1,15 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "DevOps",
+    "markdownlint",
+    "lychee",
+    "cspell",
+    "Endpoints"
+ ],
+ "ignorePaths": [
+  "node_modules/**",
+  ".git/**"
+ ]
+}
