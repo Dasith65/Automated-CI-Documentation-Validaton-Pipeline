@@ -28,7 +28,7 @@ jobs:
           config: '.cspell.json'
 
       - name: Check Broken Links
-        uses: lycheeverse/lychee--action@v2
+        uses: lycheeverse/lychee-action@v2
         with:
           args: --verbose --no-progress './**/*.md'
           fail: true
