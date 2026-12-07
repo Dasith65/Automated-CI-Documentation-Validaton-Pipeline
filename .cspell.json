@@ -6,7 +6,7 @@
     "markdownlint",
     "lychee",
     "cspell",
-    "Endpoints"
+    "Endpoints",
     "formatting"
  ],
  "ignorePaths": [
